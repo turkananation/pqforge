@@ -7,7 +7,7 @@ environment:
   sdk: ^3.14.0
 
 dependencies:
-  pqcrypto: ^0.4.4
+  pqcrypto: ^0.4.5
 
 dev_dependencies:
   lints: ^6.0.0

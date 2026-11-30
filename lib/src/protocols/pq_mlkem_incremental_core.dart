@@ -13,7 +13,7 @@ library;
 
 import 'dart:typed_data';
 
-import 'package:pqcrypto/pqcrypto.dart' hide secureZero;
+import 'package:pqcrypto/pqcrypto.dart';
 import 'package:pqcrypto/src/algos/kyber/indcpa.dart';
 import 'package:zeroize/zeroize.dart';
 
