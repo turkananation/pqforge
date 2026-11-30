@@ -12,7 +12,7 @@ library;
 import 'dart:typed_data';
 
 import 'package:pointycastle/export.dart' as pc;
-import 'package:pqcrypto/pqcrypto.dart' hide secureZero;
+import 'package:pqcrypto/pqcrypto.dart';
 import 'package:zeroize/zeroize.dart';
 
 import '../algorithms/pq_algorithms.dart';

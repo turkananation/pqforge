@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+Depend on `pqcrypto` 0.4.5. That release removes secret-dependent division
+and remainder from the ML-KEM and ML-DSA coefficient paths (KyberSlash)
+and stops exporting `secureZero`. Wipes stay on `package:zeroize`. No
+`.pqf` / `.pqfs` change.
+
 ## 0.4.15
 
 `PqXeddsa` signs a 32-byte X25519 key. The 64-byte signature matches

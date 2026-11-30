@@ -8,7 +8,7 @@ import 'dart:typed_data';
 import 'package:cryptography/cryptography.dart' as crypto;
 import 'package:cryptography/dart.dart' as crypto_dart;
 import 'package:pointycastle/export.dart' as pc;
-import 'package:pqcrypto/pqcrypto.dart' hide secureZero;
+import 'package:pqcrypto/pqcrypto.dart';
 import 'package:pqforge/src/exceptions/pqforge_exception.dart';
 import 'package:zeroize/zeroize.dart';
 

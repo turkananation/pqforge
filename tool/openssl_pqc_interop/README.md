@@ -3,7 +3,7 @@
 This is the pqcrypto OpenSSL suite, ported so pqforge's CI runs it against
 the OpenSSL 4.1.0 pin in `tool/interop/pins.env`. It is not published.
 
-It checks the `pqcrypto` 0.4.4 bytes pqforge depends on:
+It checks the `pqcrypto` 0.4.5 bytes pqforge depends on:
 
 - ML-KEM-512/768/1024, both directions, seeded keys, and implicit rejection
 - ML-DSA-44/65/87 seeded keys and hedged pure signatures
